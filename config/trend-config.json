@@ -1,0 +1,49 @@
+{
+  "trend_sources": {
+    "twitter": {
+      "enabled": true,
+      "api_key": "TWITTER_API_KEY",
+      "trending_topics_url": "https://api.twitter.com/1.1/trends/place.json",
+      "search_url": "https://api.twitter.com/1.1/search/tweets.json",
+      "keywords": ["AI tools", "ChatGPT", "AI automation", "machine learning"],
+      "minimum_tweets": 100,
+      "response_time_minutes": 15
+    },
+    "tiktok": {
+      "enabled": true,
+      "api_key": "TIKTOK_API_KEY", 
+      "trending_url": "https://open-api.tiktok.com/trending/",
+      "keywords": ["AI tools", "AI productivity", "tech trends"],
+      "minimum_views": 10000,
+      "response_time_minutes": 30
+    },
+    "reddit": {
+      "enabled": true,
+      "client_id": "REDDIT_CLIENT_ID",
+      "client_secret": "REDDIT_CLIENT_SECRET",
+      "subreddits": ["artificial", "MachineLearning", "Productivity", "tech"],
+      "minimum_upvotes": 100,
+      "response_time_minutes": 60
+    },
+    "linkedin": {
+      "enabled": true,
+      "api_key": "LINKEDIN_API_KEY",
+      "keywords": ["AI transformation", "digital transformation", "AI tools"],
+      "minimum_engagement": 50,
+      "response_time_minutes": 45
+    }
+  },
+  "detection_settings": {
+    "trend_threshold_multiplier": 2.5,
+    "sentiment_analysis": true,
+    "spam_filter": true,
+    "duplicate_detection": true,
+    "relevance_score_minimum": 0.7
+  },
+  "notification_settings": {
+    "slack_webhook": "SLACK_WEBHOOK_URL",
+    "email_alerts": true,
+    "urgent_keywords": ["breakthrough", "launch", "announcement", "released"],
+    "immediate_response_triggers": ["major_company_ai_launch", "viral_ai_trend"]
+  }
+}

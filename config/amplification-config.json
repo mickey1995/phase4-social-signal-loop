@@ -1,0 +1,78 @@
+{
+  "amplification_strategy": {
+    "platform_specific": {
+      "twitter": {
+        "post_frequency_hours": 4,
+        "engagement_reply_time_minutes": 15,
+        "retweet_threshold": 50,
+        "viral_hashtags": ["AITools", "MachineLearning", "TechTrends", "Innovation"],
+        "tagging_strategy": "industry_leaders"
+      },
+      "linkedin": {
+        "post_frequency_hours": 8,
+        "engagement_reply_time_minutes": 30,
+        "connection_threshold": 100,
+        "professional_hashtags": ["AI", "DigitalTransformation", "Productivity", "Automation"],
+        "tagging_strategy": "company_executives"
+      },
+      "reddit": {
+        "post_frequency_hours": 12,
+        "engagement_reply_time_minutes": 60,
+        "karma_threshold": 50,
+        "relevant_subreddits": ["artificial", "MachineLearning", "Productivity", "tech"],
+        "self_promotion_limit": 0.1
+      },
+      "facebook": {
+        "post_frequency_hours": 6,
+        "engagement_reply_time_minutes": 30,
+        "share_threshold": 25,
+        "group_sharing": true,
+        "visual_content_priority": true
+      }
+    },
+    "content_repurposing": {
+      "blog_to_social": true,
+      "social_threads": true,
+      "infographic_creation": true,
+      "video_transcripts": true,
+      "podcast_clips": true
+    },
+    "engagement_automation": {
+      "auto_like_threshold": 10,
+      "auto_reply_comments": false,
+      "auto_dm_settings": "qualified_leads_only",
+      "mention_respond_time_minutes": 20,
+      "sentiment_monitoring": true
+    },
+    "viral_triggers": {
+      "trending_hashtag_monitoring": true,
+      "competitor_monitoring": true,
+      "industry_news_jacking": true,
+      "celebrity_ai_mentions": true,
+      "breaking_news_response": true
+    },
+    "analytics_tracking": {
+      "metrics": ["reach", "engagement", "clicks", "conversions", "sentiment"],
+      "reporting_frequency": "daily",
+      "optimization_triggers": {
+        "low_engagement_threshold": 50,
+        "high_engagement_multiplier": 2.0,
+        "negative_sentiment_threshold": 0.3
+      }
+    }
+  },
+  "amplification_schedule": {
+    "peak_times": {
+      "twitter": ["09:00", "12:00", "18:00", "21:00"],
+      "linkedin": ["08:00", "12:00", "17:00"],
+      "reddit": ["07:00", "12:00", "20:00"],
+      "facebook": ["09:00", "13:00", "19:00"]
+    },
+    "content_rotation": {
+      "new_content_percentage": 0.7,
+      "evergreen_content_percentage": 0.3,
+      "promotion_duration_days": 7,
+      "repurposing_interval_days": 3
+    }
+  }
+}

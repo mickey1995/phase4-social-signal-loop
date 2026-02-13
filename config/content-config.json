@@ -1,0 +1,65 @@
+{
+  "content_types": {
+    "blog_post": {
+      "word_count": [1000, 3000],
+      "seo_optimization": true,
+      "internal_links": 3,
+      "call_to_action": true,
+      "affiliate_links": 2,
+      "image_requirements": 3
+    },
+    "social_media": {
+      "character_limits": {
+        "twitter": 280,
+        "linkedin": 1300,
+        "facebook": 500
+      },
+      "hashtag_count": [3, 5],
+      "emoji_usage": "moderate",
+      "tagging_strategy": "relevant_influencers"
+    },
+    "video_script": {
+      "duration_minutes": [5, 15],
+      "hook_duration_seconds": 30,
+      "cta_placement": "80%",
+      "engagement_prompts": 3
+    }
+  },
+  "brand_voice": {
+    "tone": "authoritative but approachable",
+    "expertise_level": "expert",
+    "target_audience": "professionals and businesses",
+    "writing_style": "conversational yet informative",
+    "forbidden_words": ["amazing", "revolutionary", "game-changer"],
+    "required_elements": ["data", "examples", "practical_applications"]
+  },
+  "seo_settings": {
+    "keyword_density": 0.02,
+    "lsi_keywords": true,
+    "readability_target": 8,
+    "meta_description_length": 160,
+    "title_optimization": true,
+    "internal_linking_strategy": "topic_clusters"
+  },
+  "affiliate_settings": {
+    "link_disclosure": true,
+    "commission_tracking": true,
+    "product_review_standard": "honest_and_balanced",
+    "comparison_table_inclusion": true,
+    "buying_guide_frequency": "monthly"
+  },
+  "content_calendar": {
+    "publishing_frequency": {
+      "blog_posts": 3,
+      "social_media": 7,
+      "video_content": 1
+    },
+    "content_pillars": [
+      "AI writing tools",
+      "AI image generation", 
+      "AI video creation",
+      "AI productivity tools",
+      "AI business applications"
+    ]
+  }
+}

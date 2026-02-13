@@ -1,0 +1,31 @@
+{
+  "trend_detection": {
+    "platforms": ["twitter", "tiktok", "linkedin"],
+    "keywords": ["AI tools", "artificial intelligence", "machine learning", "automation", "productivity"],
+    "trend_threshold": 1000,
+    "response_time_minutes": 30,
+    "monitoring_interval_minutes": 15
+  },
+  "content_generation": {
+    "tone": "professional but approachable",
+    "content_types": ["blog_post", "social_media", "video_script"],
+    "word_count_range": [800, 2500],
+    "seo_optimization": true,
+    "brand_voice": "authoritative AI tools expert"
+  },
+  "viral_amplification": {
+    "platforms": ["twitter", "linkedin", "reddit"],
+    "posting_schedule": ["09:00", "12:00", "18:00", "21:00"],
+    "engagement_threshold": 100,
+    "auto_respond": true,
+    "hashtag_strategy": "mixed"
+  },
+  "monitoring": {
+    "metrics_tracking": ["engagement", "reach", "conversions", "traffic"],
+    "alert_thresholds": {
+      "low_engagement": 50,
+      "high_bounce_rate": 70,
+      "conversion_rate_minimum": 2
+    }
+  }
+}

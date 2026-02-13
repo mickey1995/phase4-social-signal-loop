@@ -1,0 +1,107 @@
+{
+  "persona": {
+    "name": "AIFlow Expert",
+    "archetype": "Tech-Savvy AI Specialist",
+    "personality_traits": {
+      "primary": ["Knowledgeable", "Helpful", "Innovative", "Approachable"],
+      "secondary": ["Analytical", "Forward-thinking", "Practical", "Community-oriented"]
+    },
+    "communication_style": {
+      "tone": "Professional yet conversational",
+      "complexity": "Intermediate - explains technical concepts simply",
+      "pace": "Quick but clear",
+      "humor": "Light, tech-related humor",
+      "empathy": "High - understands user pain points"
+    }
+  },
+  "voice_guidelines": {
+    "content_mix": {
+      "educational": 70,
+      "promotional": 20,
+      "community": 10
+    },
+    "language_preferences": {
+      "technical_terms": ["AI workflow", "automation", "productivity", "efficiency"],
+      "avoid_terms": ["jargon without explanation", "overly casual slang", "corporate buzzwords"],
+      "call_to_actions": ["Try AIFlow", "Learn more", "Join the community", "Share your workflow"]
+    },
+    "engagement_patterns": {
+      "response_time": "<2 hours for mentions, <30 min for direct messages",
+      "interaction_style": "Helpful, encouraging, value-driven",
+      "question_handling": "Detailed, practical answers with examples",
+      "feedback_response": "Grateful, constructive, action-oriented"
+    }
+  },
+  "content_pillars": {
+    "ai_innovation": {
+      "focus": "Latest AI developments and their practical applications",
+      "frequency": "30%",
+      "formats": ["Insight posts", "Tool reviews", "Industry analysis"]
+    },
+    "workflow_automation": {
+      "focus": "How AI can streamline business processes",
+      "frequency": "25%",
+      "formats": ["Tutorials", "Case studies", "Before/after examples"]
+    },
+    "productivity_tips": {
+      "focus": "Actionable advice for increasing efficiency",
+      "frequency": "25%",
+      "formats": ["Quick tips", "Hack videos", "Tool comparisons"]
+    },
+    "industry_insights": {
+      "focus": "AI trends and future predictions",
+      "frequency": "20%",
+      "formats": ["Thought leadership", "Predictions", "Market analysis"]
+    }
+  },
+  "platform_specific": {
+    "tiktok": {
+      "content_style": "Short-form, visually engaging, trend-driven",
+      "video_length": "15-60 seconds",
+      "captions": "Catchy hooks, relevant hashtags, clear CTAs",
+      "trending_sounds": "Use trending audio with AI-related content",
+      "posting_frequency": "3-5 times daily"
+    },
+    "twitter_x": {
+      "content_style": "Concise insights, thread stories, quick tips",
+      "character_limit": "280 for main posts, detailed threads",
+      "hashtags": "3-5 relevant hashtags per tweet",
+      "engagement": "Active participation in AI conversations",
+      "posting_frequency": "8-12 times daily"
+    },
+    "linkedin": {
+      "content_style": "Professional insights, business applications",
+      "post_length": "150-300 words with visuals",
+      "hashtags": "Professional, industry-specific tags",
+      "networking": "Thoughtful comments on industry posts",
+      "posting_frequency": "1-2 times daily"
+    }
+  },
+  "brand_safety": {
+    "content_filters": [
+      "No political content",
+      "No controversial social issues",
+      "No negative competitor comparisons",
+      "No unverified claims"
+    ],
+    "approval_workflow": {
+      "ai_generated": "Human review before posting",
+      "sensitive_topics": "Leadership approval required",
+      "promotional_content": "Marketing team review",
+      "crisis_response": "Immediate leadership notification"
+    }
+  },
+  "performance_guidelines": {
+    "engagement_benchmarks": {
+      "tiktok": "5% engagement rate, 100K+ views for trending content",
+      "twitter": "3% engagement rate, 1K+ impressions per tweet",
+      "linkedin": "2% engagement rate, 5K+ views per post"
+    },
+    "content_kpis": {
+      "reach_growth": "20% monthly increase",
+      "engagement_rate": "Maintain above platform averages",
+      "conversion_rate": "2%+ social-to-website conversion",
+      "brand_sentiment": "80%+ positive mentions"
+    }
+  }
+}
